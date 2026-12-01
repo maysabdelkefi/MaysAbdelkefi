@@ -2,7 +2,7 @@
 
 Hi! I'm **Mays Abdelkefi** from Tunisia 
 
-- 🎓 Third-year student in **Computer Science – Embedded and Mobile Systems (SEM)** at ISET Charguia.
+- 🎓 Third-year student in **Computer Science – Embedded and Mobile Systems ** at ISET Charguia.
 - 💡 Interested in Embedded Systems, IoT and Mobile Development.
 - 🚀 Passionate about learning new technologies and developing innovative solutions.
 - 🤝 Always motivated to learn, improve my skills and work on new projects.
